@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-31",
-  "checked": "2026-12-31",
+  "updated": "2027-01-01",
+  "checked": "2027-01-01",
   "diesel": {
-    "XK": 1.52,
+    "XK": 1.51,
     "RS": 1.724,
     "HR": 1.72,
-    "SI": 1.678,
-    "AT": 1.794,
-    "DE": 2.079,
+    "SI": 1.684,
+    "AT": 1.754,
+    "DE": 2.129,
     "HU": 1.789,
     "BE": 1.978,
     "BG": 1.668,
@@ -29,52 +29,52 @@
   },
   "sources": {
     "note": "Çmimet fillestare të vendosura me dorë; përditësohen çdo javë automatikisht.",
-    "AT": "E-Control (pika reale) 2026-12-31",
-    "HR": "mzoe-gor.hr (mediana e pikave në rrugë) 2026-12-31",
-    "DE": "clever-tanken.de (MTS-K) (mediana e pikave në rrugë) 2026-12-31",
-    "HU": "EU Weekly Oil Bulletin 2026-12-31",
-    "SI": "goriva.si (mediana e pikave në rrugë) 2026-12-31",
-    "XK": "naftasot.com (mesatarja e kompanive) 2026-12-31",
-    "RS": "Çmimi maksimal shtetëror (danas.rs) 2026-12-31",
-    "BE": "EU Weekly Oil Bulletin 2026-12-31",
-    "BG": "EU Weekly Oil Bulletin 2026-12-31",
-    "CZ": "EU Weekly Oil Bulletin 2026-12-31",
-    "DK": "EU Weekly Oil Bulletin 2026-12-31",
-    "FI": "EU Weekly Oil Bulletin 2026-12-31",
-    "FR": "EU Weekly Oil Bulletin 2026-12-31",
-    "GR": "EU Weekly Oil Bulletin 2026-12-31",
-    "IE": "EU Weekly Oil Bulletin 2026-12-31",
-    "IT": "EU Weekly Oil Bulletin 2026-12-31",
-    "LU": "EU Weekly Oil Bulletin 2026-12-31",
-    "NL": "EU Weekly Oil Bulletin 2026-12-31",
-    "PL": "EU Weekly Oil Bulletin 2026-12-31",
-    "PT": "EU Weekly Oil Bulletin 2026-12-31",
-    "RO": "EU Weekly Oil Bulletin 2026-12-31",
-    "SK": "EU Weekly Oil Bulletin 2026-12-31",
-    "ES": "EU Weekly Oil Bulletin 2026-12-31",
-    "SE": "EU Weekly Oil Bulletin 2026-12-31"
+    "AT": "E-Control (pika reale) 2027-01-01",
+    "HR": "mzoe-gor.hr (mediana e pikave në rrugë) 2027-01-01",
+    "DE": "clever-tanken.de (MTS-K) (mediana e pikave në rrugë) 2027-01-01",
+    "HU": "EU Weekly Oil Bulletin 2027-01-01",
+    "SI": "goriva.si (mediana e pikave në rrugë) 2027-01-01",
+    "XK": "naftasot.com (mesatarja e kompanive) 2027-01-01",
+    "RS": "Çmimi maksimal shtetëror (danas.rs) 2027-01-01",
+    "BE": "EU Weekly Oil Bulletin 2027-01-01",
+    "BG": "EU Weekly Oil Bulletin 2027-01-01",
+    "CZ": "EU Weekly Oil Bulletin 2027-01-01",
+    "DK": "EU Weekly Oil Bulletin 2027-01-01",
+    "FI": "EU Weekly Oil Bulletin 2027-01-01",
+    "FR": "EU Weekly Oil Bulletin 2027-01-01",
+    "GR": "EU Weekly Oil Bulletin 2027-01-01",
+    "IE": "EU Weekly Oil Bulletin 2027-01-01",
+    "IT": "EU Weekly Oil Bulletin 2027-01-01",
+    "LU": "EU Weekly Oil Bulletin 2027-01-01",
+    "NL": "EU Weekly Oil Bulletin 2027-01-01",
+    "PL": "EU Weekly Oil Bulletin 2027-01-01",
+    "PT": "EU Weekly Oil Bulletin 2027-01-01",
+    "RO": "EU Weekly Oil Bulletin 2027-01-01",
+    "SK": "EU Weekly Oil Bulletin 2027-01-01",
+    "ES": "EU Weekly Oil Bulletin 2027-01-01",
+    "SE": "EU Weekly Oil Bulletin 2027-01-01"
   },
   "stations": {
     "AT": [
       {
-        "name": "F. LEITNER - SPRINT",
-        "address": "Elisabethinergasse 39",
+        "name": "F. LEITNER",
+        "address": "Kärntner Straße 4",
         "city": "Graz",
-        "price": 1.794,
+        "price": 1.754,
         "near": "Graz"
       },
       {
         "name": "F. LEITNER",
         "address": "Rebenland Center Straße 2",
         "city": "Vogau",
-        "price": 1.81,
+        "price": 1.794,
         "near": "Spielfeld"
       },
       {
-        "name": "Wildenhofer Diesel Tankstelle",
-        "address": "Gniglerstraße 5-7",
-        "city": "Salzburg",
-        "price": 1.899,
+        "name": "Shell Austria",
+        "address": "ST.JULIEN-STRASSE 33A",
+        "city": "SALZBURG",
+        "price": 1.839,
         "near": "Salzburg"
       }
     ]
@@ -187,7 +187,7 @@
       "city": "Obrežje",
       "lat": 45.89537811,
       "lng": 15.65616953,
-      "price": 1.678,
+      "price": 1.725,
       "near": "Obrežje"
     },
     {
@@ -197,7 +197,7 @@
       "city": "Obrežje",
       "lat": 45.854884,
       "lng": 15.684443,
-      "price": 1.818,
+      "price": 1.9,
       "near": "Obrežje"
     },
     {
@@ -212,23 +212,13 @@
     },
     {
       "c": "SI",
-      "name": "Petrol Novo Mesto - Žabja Vas",
-      "address": "Belokranjska Cesta 3",
+      "name": "Bs Mol Novo Mesto Levičnikova",
+      "address": "Levičnikova C. 4",
       "city": "Novo Mesto",
-      "lat": 45.797682,
-      "lng": 15.181242,
-      "price": 1.678,
+      "lat": 45.804054,
+      "lng": 15.181842,
+      "price": 1.69,
       "near": "Novo Mesto"
-    },
-    {
-      "c": "SI",
-      "name": "Bs Mol Pay&Go Ljubljana Toplarniška",
-      "address": "Toplarniška Ulica 4",
-      "city": "Ljubljana",
-      "lat": 46.056904,
-      "lng": 14.541465,
-      "price": 1.658,
-      "near": "Ljubljana"
     },
     {
       "c": "SI",
@@ -242,13 +232,13 @@
     },
     {
       "c": "SI",
-      "name": "Bs Mol Pay&Go Kranj",
-      "address": "Šuceva Ulica 23 A",
-      "city": "Kranj",
-      "lat": 46.246355,
-      "lng": 14.378,
-      "price": 1.658,
-      "near": "Kranj"
+      "name": "Bs Mol Pay&Go Ljubljana Toplarniška",
+      "address": "Toplarniška Ulica 4",
+      "city": "Ljubljana",
+      "lat": 46.056904,
+      "lng": 14.541465,
+      "price": 1.67,
+      "near": "Ljubljana"
     },
     {
       "c": "SI",
@@ -262,13 +252,13 @@
     },
     {
       "c": "SI",
-      "name": "Petrol Jesenice - Cesta Železarjev",
-      "address": "Cesta Železarjev 7B",
-      "city": "Jesenice",
-      "lat": 46.43218809,
-      "lng": 14.06315786,
-      "price": 1.678,
-      "near": "Jesenice / Karavanke"
+      "name": "Bs Mol Pay&Go Kranj",
+      "address": "Šuceva Ulica 23 A",
+      "city": "Kranj",
+      "lat": 46.246355,
+      "lng": 14.378,
+      "price": 1.67,
+      "near": "Kranj"
     },
     {
       "c": "SI",
@@ -282,22 +272,32 @@
     },
     {
       "c": "SI",
-      "name": "Petrol Ptuj - Ormoška 26/B",
-      "address": "Ormoška Cesta 26B",
+      "name": "Petrol Jesenice - Cesta Železarjev",
+      "address": "Cesta Železarjev 7B",
+      "city": "Jesenice",
+      "lat": 46.43218809,
+      "lng": 14.06315786,
+      "price": 1.725,
+      "near": "Jesenice / Karavanke"
+    },
+    {
+      "c": "SI",
+      "name": "Bs Mol Ptuj Ormoška",
+      "address": "Ormoška Cesta 32",
       "city": "Ptuj",
-      "lat": 46.41676013,
-      "lng": 15.88049476,
-      "price": 1.678,
+      "lat": 46.41600383,
+      "lng": 15.88503332,
+      "price": 1.69,
       "near": "Ptuj"
     },
     {
       "c": "SI",
-      "name": "Petrol Ptuj - Ormoška 25",
-      "address": "Ormoška Cesta 25",
+      "name": "Bs Mol Ptuj",
+      "address": "Puhova Ulica 18A",
       "city": "Ptuj",
-      "lat": 46.41703099,
-      "lng": 15.8826979,
-      "price": 1.678,
+      "lat": 46.421507,
+      "lng": 15.88666,
+      "price": 1.69,
       "near": "Ptuj"
     },
     {
@@ -312,11 +312,11 @@
     },
     {
       "c": "SI",
-      "name": "Petrol Maribor - Mlinska",
-      "address": "Mlinska Ulica 33",
+      "name": "Agas Maribor",
+      "address": "Perhavčeva Ulica 15",
       "city": "Maribor",
-      "lat": 46.5573545,
-      "lng": 15.65508386,
+      "lat": 46.525107,
+      "lng": 15.667885,
       "price": 1.678,
       "near": "Maribor"
     },
@@ -327,7 +327,7 @@
       "city": "Šentilj",
       "lat": 46.677917,
       "lng": 15.652583,
-      "price": 1.678,
+      "price": 1.69,
       "near": "Šentilj"
     },
     {
@@ -337,7 +337,7 @@
       "city": "Šentilj",
       "lat": 46.67188025,
       "lng": 15.66080301,
-      "price": 1.678,
+      "price": 1.725,
       "near": "Šentilj"
     },
     {
@@ -347,37 +347,37 @@
       "city": "Vogau",
       "lat": 46.73890659116481,
       "lng": 15.602338879077399,
-      "price": 1.81,
-      "near": "Spielfeld"
-    },
-    {
-      "c": "AT",
-      "name": "Rumpold",
-      "address": "Technologiepark 1",
-      "city": "St. Veit am Vogau",
-      "lat": 46.757742,
-      "lng": 15.623819,
-      "price": 1.813,
-      "near": "Spielfeld"
-    },
-    {
-      "c": "AT",
-      "name": "F. LEITNER - SPRINT",
-      "address": "Elisabethinergasse 39",
-      "city": "Graz",
-      "lat": 47.06724476911472,
-      "lng": 15.42748404724715,
       "price": 1.794,
+      "near": "Spielfeld"
+    },
+    {
+      "c": "AT",
+      "name": "AVANTI - Spielfeld Oberst Perleß Straße 9",
+      "address": "Oberst Perless Strasse 9",
+      "city": "Strass in der Steiermark",
+      "lat": 46.70673,
+      "lng": 15.63392,
+      "price": 1.797,
+      "near": "Spielfeld"
+    },
+    {
+      "c": "AT",
+      "name": "F. LEITNER",
+      "address": "Kärntner Straße 4",
+      "city": "Graz",
+      "lat": 47.062528766908926,
+      "lng": 15.423171549885915,
+      "price": 1.754,
       "near": "Graz"
     },
     {
       "c": "AT",
-      "name": "SOCAR Citypark",
-      "address": "Fabriksgasse 20",
-      "city": "Graz-Citypark",
-      "lat": 47.0592017,
-      "lng": 15.4287134,
-      "price": 1.794,
+      "name": "Turmöl Quick",
+      "address": "Fabrikgasse 29",
+      "city": "Graz",
+      "lat": 47.0591358,
+      "lng": 15.4265899,
+      "price": 1.754,
       "near": "Graz"
     },
     {
@@ -397,7 +397,7 @@
       "city": "Liezen",
       "lat": 47.5596481,
       "lng": 14.2437215,
-      "price": 1.829,
+      "price": 1.789,
       "near": "Liezen"
     },
     {
@@ -407,7 +407,7 @@
       "city": "Wels",
       "lat": 48.169214,
       "lng": 14.024823,
-      "price": 1.794,
+      "price": 1.779,
       "near": "Wels"
     },
     {
@@ -417,8 +417,18 @@
       "city": "Wels",
       "lat": 48.165209,
       "lng": 14.043058,
-      "price": 1.794,
+      "price": 1.779,
       "near": "Wels"
+    },
+    {
+      "c": "AT",
+      "name": "Magistrat Stadt Villach",
+      "address": "St. Johanner Straße 20",
+      "city": "Villach",
+      "lat": 46.6113273,
+      "lng": 13.8330066,
+      "price": 1.809,
+      "near": "Villach"
     },
     {
       "c": "AT",
@@ -432,33 +442,33 @@
     },
     {
       "c": "AT",
-      "name": "Rumpold",
-      "address": "Karawankenweg 17",
-      "city": "Villach",
-      "lat": 46.597867,
-      "lng": 13.849851,
-      "price": 1.85,
-      "near": "Villach"
-    },
-    {
-      "c": "AT",
-      "name": "Wildenhofer Diesel Tankstelle",
-      "address": "Gniglerstraße 5-7",
-      "city": "Salzburg",
-      "lat": 47.8157985,
-      "lng": 13.0497956,
-      "price": 1.899,
+      "name": "Shell Austria",
+      "address": "ST.JULIEN-STRASSE 33A",
+      "city": "SALZBURG",
+      "lat": 47.8109,
+      "lng": 13.04281,
+      "price": 1.839,
       "near": "Salzburg"
     },
     {
       "c": "AT",
       "name": "eni",
-      "address": "Ignaz Harrerstrasse 78",
+      "address": "Gabelsbergerstrasse 1",
       "city": "Salzburg",
-      "lat": 47.8121,
-      "lng": 13.024,
-      "price": 1.909,
+      "lat": 47.810199,
+      "lng": 13.046559,
+      "price": 1.839,
       "near": "Salzburg"
+    },
+    {
+      "c": "AT",
+      "name": "JET TANKSTELLE",
+      "address": "FRIEDHOFSTRASSE 28",
+      "city": "LINZ",
+      "lat": 48.293683,
+      "lng": 14.301109,
+      "price": 1.783,
+      "near": "Linz"
     },
     {
       "c": "AT",
@@ -467,17 +477,7 @@
       "city": "Linz",
       "lat": 48.300474,
       "lng": 14.2974598,
-      "price": 1.796,
-      "near": "Linz"
-    },
-    {
-      "c": "AT",
-      "name": "Turmöl",
-      "address": "Goethestraße 101",
-      "city": "Linz",
-      "lat": 48.30059,
-      "lng": 14.30842,
-      "price": 1.796,
+      "price": 1.784,
       "near": "Linz"
     },
     {
@@ -492,12 +492,12 @@
     },
     {
       "c": "AT",
-      "name": "Torrefina Gmbh.",
-      "address": "Schottenfeldgasse 94",
+      "name": "TANKEnergie Ringgarage",
+      "address": "Untere Viaduktgasse 47-49",
       "city": "Wien",
-      "lat": 48.2071479,
-      "lng": 16.343487,
-      "price": 1.897,
+      "lat": 48.2066605,
+      "lng": 16.3873229,
+      "price": 1.929,
       "near": "Wien"
     },
     {
@@ -567,7 +567,7 @@
       "city": "Bregenz",
       "lat": 47.4985,
       "lng": 9.73258,
-      "price": 1.869,
+      "price": 1.849,
       "near": "Bregenz"
     },
     {
@@ -577,7 +577,7 @@
       "city": "BREGENZ",
       "lat": 47.49363,
       "lng": 9.71095,
-      "price": 1.879,
+      "price": 1.859,
       "near": "Bregenz"
     },
     {
@@ -607,7 +607,7 @@
       "city": "Rosenheim",
       "lat": 47.856,
       "lng": 12.128,
-      "price": 2.089,
+      "price": 2.229,
       "near": "Rosenheim"
     },
     {
@@ -617,43 +617,33 @@
       "city": "Rosenheim",
       "lat": 47.856,
       "lng": 12.128,
-      "price": 2.099,
+      "price": 2.229,
       "near": "Rosenheim"
     },
     {
       "c": "DE",
-      "name": "Elan",
-      "address": "Münchner Str. 92",
+      "name": "V-Markt",
+      "address": "Maria-Probst-Str. 6",
       "city": "München",
       "lat": 48.137,
       "lng": 11.575,
-      "price": 2.079,
+      "price": 2.128,
       "near": "München"
     },
     {
       "c": "DE",
-      "name": "Sprint",
-      "address": "Rosenheimer Landstr. 26",
+      "name": "V-Markt",
+      "address": "Balanstr. 50",
       "city": "München",
       "lat": 48.137,
       "lng": 11.575,
-      "price": 2.089,
+      "price": 2.138,
       "near": "München"
     },
     {
       "c": "DE",
-      "name": "Edeka Seng",
-      "address": "Bergiusstr. 1",
-      "city": "Augsburg",
-      "lat": 48.371,
-      "lng": 10.898,
-      "price": 2.109,
-      "near": "Augsburg"
-    },
-    {
-      "c": "DE",
-      "name": "Ran",
-      "address": "Robinienweg 3",
+      "name": "V-Markt",
+      "address": "Grünzweigstr. 1",
       "city": "Augsburg",
       "lat": 48.371,
       "lng": 10.898,
@@ -662,53 +652,53 @@
     },
     {
       "c": "DE",
-      "name": "Jet",
-      "address": "Lerchenbergstr. 7",
-      "city": "Ulm",
-      "lat": 48.401,
-      "lng": 9.987,
-      "price": 2.109,
-      "near": "Ulm"
+      "name": "Edeka Seng",
+      "address": "Bergiusstr. 1",
+      "city": "Augsburg",
+      "lat": 48.371,
+      "lng": 10.898,
+      "price": 2.149,
+      "near": "Augsburg"
     },
     {
       "c": "DE",
-      "name": "Pin Service-Station",
-      "address": "Memminger Str. 182",
+      "name": "Avia",
+      "address": "Maybachstr. 13",
       "city": "Ulm",
       "lat": 48.401,
       "lng": 9.987,
-      "price": 2.109,
+      "price": 2.129,
       "near": "Ulm"
-    },
-    {
-      "c": "DE",
-      "name": "Sb Tankstelle",
-      "address": "Weilstr. 105",
-      "city": "Stuttgart",
-      "lat": 48.776,
-      "lng": 9.183,
-      "price": 2.029,
-      "near": "Stuttgart"
     },
     {
       "c": "DE",
       "name": "Aral",
-      "address": "Kirchheimer Str. 108",
+      "address": "Raiffeisenstr. 1",
+      "city": "Ulm",
+      "lat": 48.401,
+      "lng": 9.987,
+      "price": 2.129,
+      "near": "Ulm"
+    },
+    {
+      "c": "DE",
+      "name": "Orlen Express",
+      "address": "Augsburger Str. 740",
       "city": "Stuttgart",
       "lat": 48.776,
       "lng": 9.183,
-      "price": 2.049,
+      "price": 2.129,
       "near": "Stuttgart"
     },
     {
       "c": "DE",
-      "name": "Supermarkt Tankstelle",
-      "address": "Eichelbergstr. 34",
-      "city": "Karlsruhe",
-      "lat": 49.007,
-      "lng": 8.404,
-      "price": 2.079,
-      "near": "Karlsruhe"
+      "name": "Supermarkt-Tankstelle",
+      "address": "Wannenrain 30",
+      "city": "Stuttgart",
+      "lat": 48.776,
+      "lng": 9.183,
+      "price": 2.129,
+      "near": "Stuttgart"
     },
     {
       "c": "DE",
@@ -717,23 +707,23 @@
       "city": "Karlsruhe",
       "lat": 49.007,
       "lng": 8.404,
-      "price": 2.089,
+      "price": 2.189,
       "near": "Karlsruhe"
     },
     {
       "c": "DE",
-      "name": "Globus Markthalle",
-      "address": "Spreewaldallee 44-50",
-      "city": "Mannheim",
-      "lat": 49.487,
-      "lng": 8.466,
-      "price": 2.049,
-      "near": "Mannheim"
+      "name": "Bft",
+      "address": "Fettweisstr. 8",
+      "city": "Karlsruhe",
+      "lat": 49.007,
+      "lng": 8.404,
+      "price": 2.189,
+      "near": "Karlsruhe"
     },
     {
       "c": "DE",
-      "name": "Winkler 24H",
-      "address": "Frankenthaler Str. 222",
+      "name": "Jet",
+      "address": "Ludwigshafener Str. 32",
       "city": "Mannheim",
       "lat": 49.487,
       "lng": 8.466,
@@ -742,28 +732,38 @@
     },
     {
       "c": "DE",
-      "name": "Reifen Diehl Service Gmbh",
-      "address": "Homburger Landstr. 448",
+      "name": "Jet",
+      "address": "Bruchwiesenstr. 146",
+      "city": "Mannheim",
+      "lat": 49.487,
+      "lng": 8.466,
+      "price": 2.079,
+      "near": "Mannheim"
+    },
+    {
+      "c": "DE",
+      "name": "Jet",
+      "address": "Bieberer Str. 255",
       "city": "Frankfurt",
       "lat": 50.11,
       "lng": 8.682,
-      "price": 1.989,
+      "price": 2.119,
       "near": "Frankfurt"
     },
     {
       "c": "DE",
-      "name": "Totalenergies",
-      "address": "Alte Frankfurter Str. 92",
+      "name": "Oil!",
+      "address": "Sprendlinger Landstr. 173",
       "city": "Frankfurt",
       "lat": 50.11,
       "lng": 8.682,
-      "price": 1.999,
+      "price": 2.119,
       "near": "Frankfurt"
     },
     {
       "c": "DE",
-      "name": "Günstig Tanken Am Rewe",
-      "address": "Leibnizstr. 14",
+      "name": "Hoyer",
+      "address": "Wachtelberg 29",
       "city": "Würzburg",
       "lat": 49.792,
       "lng": 9.953,
@@ -772,32 +772,32 @@
     },
     {
       "c": "DE",
-      "name": "Jet",
-      "address": "Höchberger Str. 10",
+      "name": "Supermarkt-Tankstelle",
+      "address": "Frankfurter Str. 98",
       "city": "Würzburg",
       "lat": 49.792,
       "lng": 9.953,
-      "price": 2.099,
+      "price": 2.179,
       "near": "Würzburg"
     },
     {
       "c": "DE",
-      "name": "Orlen Express",
-      "address": "Magazinstr. 61",
+      "name": "Supermarkt-Tankstelle",
+      "address": "Bucher Hauptstr. 40",
       "city": "Nürnberg",
       "lat": 49.452,
       "lng": 11.077,
-      "price": 2.109,
+      "price": 2.089,
       "near": "Nürnberg"
     },
     {
       "c": "DE",
-      "name": "Oil! (Automatenstation)",
-      "address": "Benno-Strauß-Str. 31",
+      "name": "Esso",
+      "address": "Erlanger Str. 3",
       "city": "Nürnberg",
       "lat": 49.452,
       "lng": 11.077,
-      "price": 2.109,
+      "price": 2.099,
       "near": "Nürnberg"
     },
     {
@@ -807,7 +807,7 @@
       "city": "Regensburg",
       "lat": 49.013,
       "lng": 12.102,
-      "price": 2.129,
+      "price": 2.219,
       "near": "Regensburg"
     },
     {
@@ -817,48 +817,58 @@
       "city": "Regensburg",
       "lat": 49.013,
       "lng": 12.102,
-      "price": 2.137,
+      "price": 2.227,
       "near": "Regensburg"
     },
     {
       "c": "DE",
-      "name": "Globus Markthalle",
-      "address": "Wolfsau 4",
+      "name": "Freie Tankstelle & Kfz-Service Quack Ug",
+      "address": "Hauptstr. 36",
       "city": "Saarbrücken",
       "lat": 49.24,
       "lng": 6.997,
-      "price": 2.018,
+      "price": 2.179,
       "near": "Saarbrücken"
     },
     {
       "c": "DE",
-      "name": "Tankcenter",
-      "address": "Deutschherrnstr. 34-40",
+      "name": "Supermarkt-Tankstelle",
+      "address": "Camphauser Str. 4",
       "city": "Saarbrücken",
       "lat": 49.24,
       "lng": 6.997,
-      "price": 2.019,
+      "price": 2.179,
       "near": "Saarbrücken"
     },
     {
       "c": "DE",
-      "name": "Globus Markthalle",
-      "address": "Max-Planck-Str. 9",
+      "name": "Jet",
+      "address": "Clevischer Ring 49",
       "city": "Köln",
       "lat": 50.938,
       "lng": 6.96,
-      "price": 2.028,
+      "price": 2.139,
       "near": "Köln"
     },
     {
       "c": "DE",
-      "name": "Avex",
-      "address": "Aachener Str. 544",
+      "name": "Jet",
+      "address": "Aachener Str. 1095",
       "city": "Köln",
       "lat": 50.938,
       "lng": 6.96,
-      "price": 2.039,
+      "price": 2.149,
       "near": "Köln"
+    },
+    {
+      "c": "DE",
+      "name": "Supermarkt-Tankstelle",
+      "address": "Bataverstr. 93",
+      "city": "Düsseldorf",
+      "lat": 51.227,
+      "lng": 6.773,
+      "price": 2.159,
+      "near": "Düsseldorf"
     },
     {
       "c": "DE",
@@ -867,28 +877,8 @@
       "city": "Düsseldorf",
       "lat": 51.227,
       "lng": 6.773,
-      "price": 2.079,
+      "price": 2.159,
       "near": "Düsseldorf"
-    },
-    {
-      "c": "DE",
-      "name": "Svg-Nordrhein Eg",
-      "address": "Oerschbachstr. 150",
-      "city": "Düsseldorf",
-      "lat": 51.227,
-      "lng": 6.773,
-      "price": 2.079,
-      "near": "Düsseldorf"
-    },
-    {
-      "c": "DE",
-      "name": "Avia Xpress",
-      "address": "Schleefstr. 15",
-      "city": "Dortmund",
-      "lat": 51.514,
-      "lng": 7.468,
-      "price": 2.099,
-      "near": "Dortmund"
     },
     {
       "c": "DE",
@@ -897,77 +887,87 @@
       "city": "Dortmund",
       "lat": 51.514,
       "lng": 7.468,
-      "price": 2.099,
+      "price": 2.069,
       "near": "Dortmund"
     },
     {
       "c": "DE",
-      "name": "Elan",
-      "address": "Frankfurter Str. 241",
-      "city": "Kassel",
-      "lat": 51.312,
-      "lng": 9.479,
-      "price": 1.989,
-      "near": "Kassel"
-    },
-    {
-      "c": "DE",
-      "name": "Tankstelle",
-      "address": "Wittrockstr. 3",
-      "city": "Kassel",
-      "lat": 51.312,
-      "lng": 9.479,
-      "price": 1.989,
-      "near": "Kassel"
-    },
-    {
-      "c": "DE",
       "name": "Star",
-      "address": "Hamelner Str. 2 a",
-      "city": "Hannover",
-      "lat": 52.375,
-      "lng": 9.732,
-      "price": 1.889,
-      "near": "Hannover"
+      "address": "Schüruferstr. 285",
+      "city": "Dortmund",
+      "lat": 51.514,
+      "lng": 7.468,
+      "price": 2.069,
+      "near": "Dortmund"
     },
     {
       "c": "DE",
-      "name": "Nordoel",
-      "address": "Am Tönniesberg 14 a",
-      "city": "Hannover",
-      "lat": 52.375,
-      "lng": 9.732,
-      "price": 1.999,
-      "near": "Hannover"
+      "name": "Kaufland",
+      "address": "Franzgraben 40",
+      "city": "Kassel",
+      "lat": 51.312,
+      "lng": 9.479,
+      "price": 2.129,
+      "near": "Kassel"
     },
     {
       "c": "DE",
-      "name": "Shell",
-      "address": "Friedrich-Ebert-Damm 171",
-      "city": "Hamburg",
-      "lat": 53.551,
-      "lng": 9.993,
+      "name": "Jet",
+      "address": "Hannoversche Str. 4",
+      "city": "Kassel",
+      "lat": 51.312,
+      "lng": 9.479,
+      "price": 2.139,
+      "near": "Kassel"
+    },
+    {
+      "c": "DE",
+      "name": "Cleancar Ag",
+      "address": "Vahrenwalderstr. 285",
+      "city": "Hannover",
+      "lat": 52.375,
+      "lng": 9.732,
       "price": 1.969,
-      "near": "Hamburg"
+      "near": "Hannover"
     },
     {
       "c": "DE",
-      "name": "Totalenergies Truckstop",
-      "address": "Aluminiumstr. 5",
+      "name": "Esso",
+      "address": "Göttinger Chaussee 107",
+      "city": "Hannover",
+      "lat": 52.375,
+      "lng": 9.732,
+      "price": 1.979,
+      "near": "Hannover"
+    },
+    {
+      "c": "DE",
+      "name": "Jet",
+      "address": "Rugenbarg 266-268",
       "city": "Hamburg",
       "lat": 53.551,
       "lng": 9.993,
-      "price": 1.979,
+      "price": 2.099,
       "near": "Hamburg"
     },
     {
       "c": "DE",
-      "name": "Sb",
-      "address": "Schlengstr. 8 a",
+      "name": "Jet",
+      "address": "Horner Landstr. 380",
+      "city": "Hamburg",
+      "lat": 53.551,
+      "lng": 9.993,
+      "price": 2.099,
+      "near": "Hamburg"
+    },
+    {
+      "c": "DE",
+      "name": "Ratio",
+      "address": "Henleinstr. 1",
       "city": "Bremen",
       "lat": 53.079,
       "lng": 8.801,
-      "price": 2.069,
+      "price": 2.089,
       "near": "Bremen"
     },
     {
@@ -977,78 +977,68 @@
       "city": "Bremen",
       "lat": 53.079,
       "lng": 8.801,
-      "price": 2.079,
+      "price": 2.109,
       "near": "Bremen"
     },
     {
       "c": "DE",
-      "name": "Sprint",
-      "address": "Kniprodestr. 25",
+      "name": "Orlen Express",
+      "address": "Otto-Suhr-Allee 132",
       "city": "Berlin",
       "lat": 52.52,
       "lng": 13.405,
-      "price": 2.039,
+      "price": 2.169,
       "near": "Berlin"
     },
     {
       "c": "DE",
-      "name": "Elan",
-      "address": "Storkower Str. 116",
+      "name": "Supermarkt-Tankstelle",
+      "address": "Bessemerstr. 57",
       "city": "Berlin",
       "lat": 52.52,
       "lng": 13.405,
-      "price": 2.039,
+      "price": 2.169,
       "near": "Berlin"
     },
     {
       "c": "DE",
-      "name": "Supermarkt",
-      "address": "Torgauer Str. 279",
+      "name": "Globus Markthalle",
+      "address": "An der Passage 1",
       "city": "Leipzig",
       "lat": 51.34,
       "lng": 12.375,
-      "price": 2.109,
+      "price": 2.188,
       "near": "Leipzig"
     },
     {
       "c": "DE",
-      "name": "Elan",
-      "address": "Riesaer Str. 74",
+      "name": "Orlen",
+      "address": "Georg-Schumann-Str. 392",
       "city": "Leipzig",
       "lat": 51.34,
       "lng": 12.375,
-      "price": 2.109,
+      "price": 2.189,
       "near": "Leipzig"
     },
     {
       "c": "DE",
-      "name": "Aral",
-      "address": "Österreicher Str. 64",
+      "name": "Supermarkt-Tankstelle",
+      "address": "Boderitzer Str. 32",
       "city": "Dresden",
       "lat": 51.05,
       "lng": 13.738,
-      "price": 2.089,
+      "price": 2.139,
       "near": "Dresden"
     },
     {
       "c": "DE",
-      "name": "Greenline",
-      "address": "Großenhainer Str. 44",
+      "name": "Star",
+      "address": "Reicker Str. 35",
       "city": "Dresden",
       "lat": 51.05,
       "lng": 13.738,
-      "price": 2.098,
+      "price": 2.149,
       "near": "Dresden"
-    },
-    {
-      "c": "DE",
-      "name": "Fus Gmbh Mineralöle",
-      "address": "Blankreutestr. 11",
-      "city": "Freiburg",
-      "lat": 47.999,
-      "lng": 7.842,
-      "price": 2.059,
-      "near": "Freiburg"
     },
     {
       "c": "DE",
@@ -1057,7 +1047,17 @@
       "city": "Freiburg",
       "lat": 47.999,
       "lng": 7.842,
-      "price": 2.059,
+      "price": 2.039,
+      "near": "Freiburg"
+    },
+    {
+      "c": "DE",
+      "name": "Jet",
+      "address": "Ingeborg-Krummer-Schroth-Str. 33",
+      "city": "Freiburg",
+      "lat": 47.999,
+      "lng": 7.842,
+      "price": 2.039,
       "near": "Freiburg"
     },
     {
@@ -1067,27 +1067,27 @@
       "city": "Aachen",
       "lat": 50.776,
       "lng": 6.084,
-      "price": 2.029,
+      "price": 2.069,
       "near": "Aachen"
     },
     {
       "c": "DE",
-      "name": "Pm",
-      "address": "Trierer Str. 21",
+      "name": "Esso",
+      "address": "Roermonder Str. 116",
       "city": "Aachen",
       "lat": 50.776,
       "lng": 6.084,
-      "price": 2.029,
+      "price": 2.069,
       "near": "Aachen"
     },
     {
       "c": "DE",
-      "name": "Totalenergies",
-      "address": "Servaisstr. 1",
+      "name": "Shell",
+      "address": "St.-Barbara-Ufer 42",
       "city": "Trier",
       "lat": 49.75,
       "lng": 6.637,
-      "price": 2.039,
+      "price": 2.219,
       "near": "Trier"
     },
     {
@@ -1097,47 +1097,47 @@
       "city": "Trier",
       "lat": 49.75,
       "lng": 6.637,
-      "price": 2.049,
+      "price": 2.219,
       "near": "Trier"
     },
     {
       "c": "DE",
-      "name": "Globus Markthalle",
-      "address": "Merkurstr. 57",
+      "name": "Winkler 24H",
+      "address": "Mainzerstr. 110",
       "city": "Kaiserslautern",
       "lat": 49.444,
       "lng": 7.769,
-      "price": 2.018,
+      "price": 2.179,
       "near": "Kaiserslautern"
     },
     {
       "c": "DE",
-      "name": "Tankstelle Am Waschpark",
-      "address": "Gustave-Eiffel-Str. 2",
+      "name": "Bft",
+      "address": "Kantstr. 64",
       "city": "Kaiserslautern",
       "lat": 49.444,
       "lng": 7.769,
-      "price": 2.019,
+      "price": 2.189,
       "near": "Kaiserslautern"
     },
     {
       "c": "DE",
-      "name": "Globus Markthalle",
-      "address": "Jakob-Caspers-Str.  2",
+      "name": "Jet",
+      "address": "Provinzialstr. 19",
       "city": "Koblenz",
       "lat": 50.356,
       "lng": 7.594,
-      "price": 1.908,
+      "price": 2.059,
       "near": "Koblenz"
     },
     {
       "c": "DE",
-      "name": "Globus Markthalle",
-      "address": "Koblenzer Str. 35",
+      "name": "Oil!",
+      "address": "Provinzialstr. 8",
       "city": "Koblenz",
       "lat": 50.356,
       "lng": 7.594,
-      "price": 1.929,
+      "price": 2.059,
       "near": "Koblenz"
     },
     {
@@ -1147,7 +1147,7 @@
       "city": "Münster",
       "lat": 51.961,
       "lng": 7.626,
-      "price": 1.949,
+      "price": 2.089,
       "near": "Münster"
     },
     {
@@ -1157,67 +1157,67 @@
       "city": "Münster",
       "lat": 51.961,
       "lng": 7.626,
-      "price": 1.959,
+      "price": 2.099,
       "near": "Münster"
     },
     {
       "c": "DE",
-      "name": "Elan",
-      "address": "Braker Str. 79",
+      "name": "Orlen",
+      "address": "Detmolder Str. 272",
       "city": "Bielefeld",
       "lat": 52.03,
       "lng": 8.532,
-      "price": 1.949,
+      "price": 1.939,
       "near": "Bielefeld"
     },
     {
       "c": "DE",
-      "name": "Westfalen",
-      "address": "Röntgenstr. 2",
+      "name": "Supermarkt-Tankstelle",
+      "address": "Schweriner Str. 4",
       "city": "Bielefeld",
       "lat": 52.03,
       "lng": 8.532,
-      "price": 2.079,
+      "price": 1.999,
       "near": "Bielefeld"
     },
     {
       "c": "DE",
-      "name": "Tankcenter",
-      "address": "Wersener Str. 70",
+      "name": "Jet",
+      "address": "Bremer Str. 100",
       "city": "Osnabrück",
       "lat": 52.279,
       "lng": 8.047,
-      "price": 2.049,
+      "price": 2.109,
       "near": "Osnabrück"
     },
     {
       "c": "DE",
-      "name": "Ratio",
-      "address": "Benzstr. 17",
+      "name": "Star",
+      "address": "Bremer Str. 231",
       "city": "Osnabrück",
       "lat": 52.279,
       "lng": 8.047,
-      "price": 2.049,
+      "price": 2.109,
       "near": "Osnabrück"
     },
     {
       "c": "DE",
-      "name": "Raiffeisen",
-      "address": "Lange Str. 20",
+      "name": "Greenline",
+      "address": "Gotthelf-Leimbach-Str. 17",
       "city": "Göttingen",
       "lat": 51.541,
       "lng": 9.916,
-      "price": 2.109,
+      "price": 2.148,
       "near": "Göttingen"
     },
     {
       "c": "DE",
-      "name": "Bft",
-      "address": "Hauptstr. 28",
+      "name": "Tankstelle Bono Pick + Pay Mitnahme-Möbel Gmbh",
+      "address": "Große Breite 7",
       "city": "Göttingen",
       "lat": 51.541,
       "lng": 9.916,
-      "price": 2.109,
+      "price": 2.149,
       "near": "Göttingen"
     },
     {
@@ -1227,18 +1227,28 @@
       "city": "Erfurt",
       "lat": 50.978,
       "lng": 11.029,
-      "price": 2.079,
+      "price": 2.059,
       "near": "Erfurt"
     },
     {
       "c": "DE",
-      "name": "Star",
-      "address": "Am Roten Berg 15",
+      "name": "Jet",
+      "address": "August-Röbling-Str. 7",
       "city": "Erfurt",
       "lat": 50.978,
       "lng": 11.029,
-      "price": 2.089,
+      "price": 2.059,
       "near": "Erfurt"
+    },
+    {
+      "c": "DE",
+      "name": "Nibelungentankstelle",
+      "address": "Wiener Str. 69",
+      "city": "Passau",
+      "lat": 48.567,
+      "lng": 13.431,
+      "price": 2.099,
+      "near": "Passau"
     },
     {
       "c": "DE",
@@ -1247,37 +1257,27 @@
       "city": "Passau",
       "lat": 48.567,
       "lng": 13.431,
-      "price": 2.089,
+      "price": 2.239,
       "near": "Passau"
     },
     {
       "c": "DE",
-      "name": "Baywa",
-      "address": "Baywa Str. 6",
-      "city": "Passau",
-      "lat": 48.567,
-      "lng": 13.431,
-      "price": 2.089,
-      "near": "Passau"
-    },
-    {
-      "c": "DE",
-      "name": "Edeka Braun Tankstelle",
-      "address": "Lena-Christ-Str. 1",
-      "city": "Ingolstadt",
-      "lat": 48.766,
-      "lng": 11.426,
-      "price": 2.079,
-      "near": "Ingolstadt"
-    },
-    {
-      "c": "DE",
-      "name": "Shell",
-      "address": "Theodor-Heuss-Str. 54",
+      "name": "Brennstoffe Finkenzeller Gmbh & Co. Kg",
+      "address": "Ingolstädter Str. 33",
       "city": "Ingolstadt",
       "lat": 48.766,
       "lng": 11.426,
       "price": 2.099,
+      "near": "Ingolstadt"
+    },
+    {
+      "c": "DE",
+      "name": "Agip Eni",
+      "address": "Am Hochfeldweg 2",
+      "city": "Ingolstadt",
+      "lat": 48.766,
+      "lng": 11.426,
+      "price": 2.199,
       "near": "Ingolstadt"
     },
     {
@@ -1287,7 +1287,7 @@
       "city": "Kempten",
       "lat": 47.727,
       "lng": 10.315,
-      "price": 2.139,
+      "price": 2.169,
       "near": "Kempten"
     },
     {
@@ -1297,7 +1297,7 @@
       "city": "Kempten",
       "lat": 47.727,
       "lng": 10.315,
-      "price": 2.139,
+      "price": 2.169,
       "near": "Kempten"
     },
     {
@@ -1307,28 +1307,18 @@
       "city": "Konstanz",
       "lat": 47.66,
       "lng": 9.175,
-      "price": 2.099,
+      "price": 2.219,
       "near": "Konstanz"
     },
     {
       "c": "DE",
-      "name": "Bft",
-      "address": "Martin-Schleyer-Str. 6",
+      "name": "Esso",
+      "address": "Meersburger Str. 1",
       "city": "Konstanz",
       "lat": 47.66,
       "lng": 9.175,
-      "price": 2.099,
+      "price": 2.219,
       "near": "Konstanz"
-    },
-    {
-      "c": "DE",
-      "name": "Lenz Energie",
-      "address": "Eppinger Str. 28",
-      "city": "Heilbronn",
-      "lat": 49.142,
-      "lng": 9.219,
-      "price": 2.049,
-      "near": "Heilbronn"
     },
     {
       "c": "DE",
@@ -1337,27 +1327,37 @@
       "city": "Heilbronn",
       "lat": 49.142,
       "lng": 9.219,
-      "price": 2.049,
+      "price": 2.039,
       "near": "Heilbronn"
     },
     {
       "c": "DE",
-      "name": "Aral",
-      "address": "Bundesstr. 3",
+      "name": "Toptank",
+      "address": "Neuenstädter Str. 42",
+      "city": "Heilbronn",
+      "lat": 49.142,
+      "lng": 9.219,
+      "price": 2.059,
+      "near": "Heilbronn"
+    },
+    {
+      "c": "DE",
+      "name": "Tankhof Grün",
+      "address": "Obere Landstr. 13-15",
       "city": "Offenburg",
       "lat": 48.473,
       "lng": 7.944,
-      "price": 2.089,
+      "price": 2.199,
       "near": "Offenburg"
     },
     {
       "c": "DE",
-      "name": "Markenfreie Ts",
-      "address": "Rammersweier Str. 18",
+      "name": "Shell",
+      "address": "Schutterwälder Str. 2",
       "city": "Offenburg",
       "lat": 48.473,
       "lng": 7.944,
-      "price": 2.099,
+      "price": 2.219,
       "near": "Offenburg"
     },
     {
@@ -1367,7 +1367,7 @@
       "city": "Fulda",
       "lat": 50.555,
       "lng": 9.68,
-      "price": 1.979,
+      "price": 2.169,
       "near": "Fulda"
     },
     {
@@ -1377,33 +1377,33 @@
       "city": "Fulda",
       "lat": 50.555,
       "lng": 9.68,
-      "price": 1.989,
+      "price": 2.179,
       "near": "Fulda"
     },
     {
       "c": "DE",
-      "name": "Star",
-      "address": "Alt Salbke 60-63",
-      "city": "Magdeburg",
-      "lat": 52.121,
-      "lng": 11.628,
-      "price": 2.109,
-      "near": "Magdeburg"
-    },
-    {
-      "c": "DE",
       "name": "Greenline",
-      "address": "Gustav-Ricker-Str. 1",
+      "address": "Olvenstedter Graseweg 37",
       "city": "Magdeburg",
       "lat": 52.121,
       "lng": 11.628,
-      "price": 2.118,
+      "price": 2.128,
       "near": "Magdeburg"
     },
     {
       "c": "DE",
-      "name": "Supermarkt-Tankstelle",
-      "address": "Mergenthalerstr. 13",
+      "name": "Orlen",
+      "address": "Curt-Schröter-Str. 2",
+      "city": "Magdeburg",
+      "lat": 52.121,
+      "lng": 11.628,
+      "price": 2.129,
+      "near": "Magdeburg"
+    },
+    {
+      "c": "DE",
+      "name": "Famila",
+      "address": "Schönkirchener Str. 80",
       "city": "Kiel",
       "lat": 54.323,
       "lng": 10.123,
@@ -1412,12 +1412,12 @@
     },
     {
       "c": "DE",
-      "name": "Famila",
-      "address": "Grot Steenbusch 35",
+      "name": "Bft",
+      "address": "Heikendorfer Weg 79",
       "city": "Kiel",
       "lat": 54.323,
       "lng": 10.123,
-      "price": 2.089,
+      "price": 2.099,
       "near": "Kiel"
     },
     {
@@ -1427,23 +1427,33 @@
       "city": "Rostock",
       "lat": 54.092,
       "lng": 12.099,
-      "price": 2.089,
+      "price": 2.169,
       "near": "Rostock"
     },
     {
       "c": "DE",
-      "name": "Avia",
-      "address": "Hohen Tannen 4",
+      "name": "Globus Markthalle",
+      "address": "Globusring 1",
       "city": "Rostock",
       "lat": 54.092,
       "lng": 12.099,
-      "price": 2.089,
+      "price": 2.178,
       "near": "Rostock"
     },
     {
       "c": "DE",
-      "name": "Famila",
-      "address": "Ravensbusch 12",
+      "name": "Citti",
+      "address": "Herrenholz 14",
+      "city": "Lübeck",
+      "lat": 53.866,
+      "lng": 10.687,
+      "price": 2.079,
+      "near": "Lübeck"
+    },
+    {
+      "c": "DE",
+      "name": "Team",
+      "address": "Schlutuper Str. 33",
       "city": "Lübeck",
       "lat": 53.866,
       "lng": 10.687,
@@ -1452,32 +1462,22 @@
     },
     {
       "c": "DE",
-      "name": "Star",
-      "address": "Walderseestr. 19-29",
-      "city": "Lübeck",
-      "lat": 53.866,
-      "lng": 10.687,
-      "price": 2.099,
-      "near": "Lübeck"
-    },
-    {
-      "c": "DE",
-      "name": "Kuster Energy",
-      "address": "Homberger Str. 170",
+      "name": "Tramin",
+      "address": "Kölner Str. 89",
       "city": "Duisburg",
       "lat": 51.435,
       "lng": 6.762,
-      "price": 2.089,
+      "price": 2.099,
       "near": "Duisburg"
     },
     {
       "c": "DE",
-      "name": "Oil!",
-      "address": "Düsseldorfer Str. 184",
+      "name": "Star",
+      "address": "Kölner Str. 69",
       "city": "Duisburg",
       "lat": 51.435,
       "lng": 6.762,
-      "price": 2.089,
+      "price": 2.099,
       "near": "Duisburg"
     }
   ]
